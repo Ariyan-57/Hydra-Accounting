@@ -4,11 +4,13 @@ import {BookOpen,Calculator,FileText,GraduationCap,LayoutDashboard,Search,Chevro
 import {divisions} from '@/lib/syllabus';
 
 type Page='overview'|'syllabus'|'workspace'|'papers'|'notes';
+type Topic = readonly [string, string, string];
+const allTopics: Topic[] = divisions.reduce<Topic[]>((all, division) => all.concat(division.topics.map(topic => [...topic] as Topic)), []);
 const statementRows=['Sales','Less: Sales returns','Net sales','Opening inventory','Purchases','Carriage inwards','Customs duty','Less: Purchases returns','Less: Closing inventory','Cost of sales','Gross profit','Other income','Discount received','Commission received','Reduction in allowance for irrecoverable debts','Gain on disposal of non-current assets','Total income','Expenses','Salaries and wages','Rent expenses','Insurance expense','Heating and lighting','Sundry expenses','Depreciation expense','Increase in allowance for irrecoverable debts','Discount allowed','Carriage outwards','Irrecoverable debt expense','Financial cost','Repairs and maintenance','Profit / (loss) for the year'];
 const money=(n:number)=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
 export default function Home(){
  const [page,setPage]=useState<Page>('overview'); const [selected,setSelected]=useState('5.1'); const [query,setQuery]=useState(''); const [mobile,setMobile]=useState(false); const [values,setValues]=useState<Record<string,string>>({});
- const topic=useMemo(()=>divisions.flatMap(d=>d.topics).find(t=>t[0]===selected),[selected]);
+const topic=useMemo(()=>allTopics.find(t=>t[0]===selected),[selected]);
  const nav=[['overview','Overview',LayoutDashboard],['syllabus','Syllabus',BookOpen],['workspace','Accounting workspace',Calculator],['papers','Past papers',FileText],['notes','Notes & revision',BookMarked]] as const;
  const amount=(k:string)=>Number(values[k]||0);
  const netSales=amount('Sales')-amount('Less: Sales returns');
