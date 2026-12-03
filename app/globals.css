@@ -80,3 +80,9 @@ button,input,select{font-weight:650}
 .theme-dark .paper-result span{color:#a8c1d4}
 .theme-dark .syllabus-pill{background:#20394e;border-color:#3a5a74;color:#b9e1ff}
 @media(max-width:760px){.theme-toggle{padding:7px 8px;font-size:10px}.top-right{gap:7px}}
+
+/* Custom adjustment controls: keep the delete action beyond the amount column. */
+.paper-grid .custom-account-adjustment{width:calc(100% + 42px);grid-template-columns:minmax(0,1fr) minmax(150px,190px) 160px 32px;align-items:center;gap:7px;margin:7px 0 7px 0;padding-right:0}
+.paper-grid .custom-account-adjustment input[aria-label='Adjustment amount']{width:100%;text-align:right}
+.paper-grid .custom-account-adjustment button{width:30px;height:32px;justify-self:end;display:grid;place-items:center}
+@media(max-width:760px){.paper-grid .custom-account-adjustment{width:100%;grid-template-columns:1fr 1fr}.paper-grid .custom-account-adjustment input:first-child{grid-column:span 2}.paper-grid .custom-account-adjustment input[aria-label='Adjustment amount']{grid-column:1}.paper-grid .custom-account-adjustment button{grid-column:2;justify-self:end}}
