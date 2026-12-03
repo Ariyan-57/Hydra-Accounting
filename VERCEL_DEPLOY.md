@@ -1,11 +1,6 @@
-# Deployment checklist
-
-- [ ] Create a **new** GitHub repository: `hydra-accounting`
-- [ ] Upload all files in this folder to the repository root
-- [ ] Import that new repository into Vercel as a new project
-- [ ] Confirm Next.js framework detection
-- [ ] Deploy (no API keys or environment variables required)
-- [ ] If available, assign `hydra-accounting.vercel.app`
-- [ ] Test desktop and mobile layouts
-
-Do not select or import the existing ATLAS repository.
+# Deploy HYDRA
+1. Replace the repository contents with this project (keep the root-level `package.json`).
+2. Commit to `main`.
+3. Vercel will detect the GitHub commit and run `npm run build`.
+4. No environment variables are needed.
+5. Check the deployment logs if the build fails.
