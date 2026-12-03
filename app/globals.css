@@ -38,3 +38,45 @@ button,input,select{font-weight:650}
 .format-row{padding:7px 13px;border-top:1px solid #edf1f4;font-size:11px;color:#506477;font-weight:650}
 .modal-done{margin-top:16px}
 @media(max-width:600px){.workspace-tabs button{padding:11px 13px;font-size:11px}.paper-title{padding-top:58px}.paper-title-actions{left:10px;right:auto}.format-modal{padding:16px}}
+/* Final Accounts: custom adjustments are entered directly in the relevant statement section. */
+.add-inline-adjustment{margin:12px 30px 0;font-weight:850}
+.custom-account-adjustment{padding:5px 0;background:#f7fbff;border-bottom:1px dashed #cfe2f1}
+.custom-account-adjustment input,.custom-account-adjustment select{height:32px;border:1px solid #d9e7f1;border-radius:5px;padding:0 8px;font-size:10px;background:#fff}
+.custom-account-adjustment button{height:30px;border:0;border-radius:5px;background:#edf3f8;color:#62798c}
+@media(max-width:760px){.add-inline-adjustment{margin:10px 8px 0}.custom-account-adjustment{grid-template-columns:1fr 1fr}.custom-account-adjustment input:first-child{grid-column:span 2}}
+
+/* Accessible light/dark appearance switch. The theme preference is saved in this browser. */
+.theme-toggle{border:1px solid #d7e3ec;background:#f5f9fc;color:#29445b;border-radius:8px;padding:8px 11px;font-size:11px;font-weight:850;white-space:nowrap}
+.theme-toggle:hover{background:#e8f3fb}
+.theme-dark{--ink:#e8f0f7;--muted:#a5b5c4;--line:#2b3b4b;--bg:#0d1722;--paper:#172432;color:var(--ink);background:var(--bg)}
+.theme-dark .main,.theme-dark .content{background:var(--bg);color:var(--ink)}
+.theme-dark .topbar{background:#111e2b;border-color:#2b3b4b}
+.theme-dark .breadcrumb{color:#b4c4d2}
+.theme-dark .theme-toggle{background:#23384a;border-color:#40586c;color:#e5f2fc}
+.theme-dark .theme-toggle:hover{background:#2d465b}
+.theme-dark .welcome{background:linear-gradient(110deg,#1b3448,#172a3b 57%,#203c52);border-color:#35536b}
+.theme-dark .welcome h1,.theme-dark .section-heading h2,.theme-dark .page-intro h1,.theme-dark .tool-card h3,.theme-dark .notes-card h2,.theme-dark .topic-detail h2,.theme-dark .question-card h2{color:#edf5fb}
+.theme-dark .welcome p,.theme-dark .page-intro p,.theme-dark .tool-card p,.theme-dark .topic-detail p,.theme-dark .notes-card ol,.theme-dark .workspace-coming p{color:#a9bac8}
+.theme-dark .stat,.theme-dark .tool-card,.theme-dark .division,.theme-dark .topic-detail,.theme-dark .notes-card,.theme-dark .question-card,.theme-dark .mini-tool,.theme-dark .paper-result-card,.theme-dark .progress-topic-list section,.theme-dark .topical-controls,.theme-dark .workspace-switch,.theme-dark .paper-filters,.theme-dark .workspace-coming,.theme-dark .paper-workspace,.theme-dark .format-modal{background:#172635;border-color:#304456;color:#e6eef5}
+.theme-dark .stat div b,.theme-dark .paper-title b,.theme-dark .paper-line-row span,.theme-dark .paper-line-row b,.theme-dark .format-modal h2{color:#e8f1f8}
+.theme-dark .stat span,.theme-dark .detail-kicker,.theme-dark .modal-subtitle{color:#a6b7c5}
+.theme-dark .paper-title,.theme-dark .paper-grid,.theme-dark .paper-result{background:#172635;border-color:#304456}
+.theme-dark .paper-title span,.theme-dark .paper-line-row,.theme-dark .paper-section,.theme-dark .paper-col-head{border-color:#304456;color:#b8c8d5}
+.theme-dark .paper-col-head,.theme-dark .format-preview-head{background:#203447;color:#dceaf5}
+.theme-dark .paper-section,.theme-dark .format-section{background:#1c3041;color:#dceaf5}
+.theme-dark .paper-line-row input,.theme-dark .custom-account-adjustment input,.theme-dark .custom-account-adjustment select,.theme-dark .workspace-switch select,.theme-dark .partner-settings input,.theme-dark .topical-controls select,.theme-dark .paper-filters select,.theme-dark .searchbox,.theme-dark .searchbox input{background:#101d29;color:#e8f0f7;border-color:#405365}
+.theme-dark .custom-account-adjustment{background:#1b3042;border-color:#3c5367}
+.theme-dark .custom-account-adjustment button,.theme-dark .modal-close{background:#263b4e;color:#dceaf5;border-color:#40576a}
+.theme-dark .format-button{background:#20394e;color:#a9d9ff;border-color:#42627c}
+.theme-dark .format-preview{border-color:#3a4d5f}
+.theme-dark .format-row{background:#172635;color:#c2d0dc;border-color:#304456}
+.theme-dark .topic-row{background:#172635;color:#c2d0dc;border-color:#304456}
+.theme-dark .topic-row:hover,.theme-dark .topic-row.chosen{background:#20394e;color:#d5edff}
+.theme-dark .worked-example,.theme-dark .answer-panel,.theme-dark .notice,.theme-dark .archive-alert{background:#1c3448;border-color:#35536b;color:#dceaf5}
+.theme-dark .worked-example p,.theme-dark .answer-panel p,.theme-dark .notice p,.theme-dark .archive-alert p{color:#b1c2d0}
+.theme-dark .secondary{background:#203447;color:#e3eef7;border-color:#40576a}
+.theme-dark .modal-backdrop{background:#030a11c9}
+.theme-dark .paper-result{background:#1b3448}
+.theme-dark .paper-result span{color:#a8c1d4}
+.theme-dark .syllabus-pill{background:#20394e;border-color:#3a5a74;color:#b9e1ff}
+@media(max-width:760px){.theme-toggle{padding:7px 8px;font-size:10px}.top-right{gap:7px}}
