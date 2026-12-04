@@ -97,10 +97,22 @@ button,input,select{font-weight:650}
 .custom-account-adjustment .adjustment-amount-brackets::after{content:')';}
 .custom-account-adjustment .adjustment-amount-brackets input{min-width:0;flex:1;text-align:right}
 .theme-dark .paper-line-row .amount-with-brackets{border-color:#304456}
-/* User-defined expense detail rows in Final Accounts */
-.paper-line-row.expense-entry-line>span:first-child input{border-left:0;text-align:left;padding-left:10px}
-.paper-line-row.expense-entry-line .amount-with-brackets{display:flex;align-items:center;justify-content:flex-end;min-width:0;border-left:1px solid #e6edf2;padding:0 8px}
-.paper-line-row.expense-entry-line .amount-with-brackets input{border:0;min-width:0;flex:1;padding:0 3px}
-.add-expense-line{margin:8px 0 10px 10px;padding:8px 11px;font-size:10px}
-.add-inline-adjustment{display:flex;margin:0 auto 14px;width:max-content;max-width:calc(100% - 20px);font-weight:850}
-.theme-dark .paper-line-row.expense-entry-line .amount-with-brackets{border-color:#304456}
+
+/* Statement of Financial Position entry grid */
+.sofp-grid{display:flex;flex-direction:column;gap:0;}
+.sofp-heading-row,.sofp-entry-row{display:grid;grid-template-columns:minmax(180px,2fr) repeat(3,minmax(90px,1fr));gap:10px;align-items:center;}
+.sofp-heading-row{font-weight:800;padding:12px 10px;border-bottom:2px solid var(--line,#cbd5e1);}
+.sofp-entry-row{padding:5px 10px;border-bottom:1px solid var(--line,#e2e8f0);}
+.sofp-entry-row input{width:100%;min-width:0;font-weight:600;}
+.sofp-entry-row b,.sofp-heading-row span:not(:first-child){text-align:right;}
+.sofp-empty-cell{text-align:right;color:var(--muted,#64748b);}
+.sofp-subtotal{display:flex;justify-content:space-between;gap:16px;padding:10px;font-weight:800;border-top:1px solid var(--line,#cbd5e1);}
+.sofp-calculate{align-self:flex-start;margin:16px 10px;}
+.sofp-balance-message{margin:0 10px 14px;padding:12px 14px;border-radius:8px;font-weight:800;}
+.sofp-balance-message.balanced{background:#e8f7ee;color:#17633a;}
+.sofp-balance-message.unbalanced{background:#fff2e8;color:#9a4315;}
+@media(max-width:640px){.sofp-heading-row,.sofp-entry-row{grid-template-columns:minmax(115px,1.5fr) repeat(3,minmax(65px,1fr));gap:5px;font-size:12px}.sofp-entry-row input{font-size:12px;padding:7px 4px}}
+.sofp-heading-row.sofp-four-cols,.sofp-entry-row.sofp-four-cols{grid-template-columns:minmax(180px,2fr) repeat(3,minmax(90px,1fr));}
+.sofp-heading-row.sofp-three-cols,.sofp-entry-row.sofp-three-cols{grid-template-columns:minmax(180px,2fr) repeat(2,minmax(90px,1fr));}
+.format-row.sofp-four-cols,.format-row.sofp-three-cols{display:grid;gap:10px;grid-template-columns:minmax(180px,2fr) repeat(3,minmax(90px,1fr));}
+.format-row.sofp-three-cols{grid-template-columns:minmax(180px,2fr) repeat(2,minmax(90px,1fr));}
