@@ -86,3 +86,21 @@ button,input,select{font-weight:650}
 .paper-grid .custom-account-adjustment input[aria-label='Adjustment amount']{width:100%;text-align:right}
 .paper-grid .custom-account-adjustment button{width:30px;height:32px;justify-self:end;display:grid;place-items:center}
 @media(max-width:760px){.paper-grid .custom-account-adjustment{width:100%;grid-template-columns:1fr 1fr}.paper-grid .custom-account-adjustment input:first-child{grid-column:span 2}.paper-grid .custom-account-adjustment input[aria-label='Adjustment amount']{grid-column:1}.paper-grid .custom-account-adjustment button{grid-column:2;justify-self:end}}
+
+/* Brackets identify amounts deducted in income statements. */
+.paper-line-row .amount-with-brackets{display:flex;align-items:center;justify-content:flex-end;min-width:0;border-left:1px solid #e6edf2;padding:0 8px;color:inherit;font-weight:650}
+.paper-line-row .amount-with-brackets::before,.paper-line-row .amount-with-brackets::after{content:'(';font-weight:700;color:inherit}
+.paper-line-row .amount-with-brackets::after{content:')'}
+.paper-line-row .amount-with-brackets input{border:0;min-width:0;flex:1;padding:0 3px}
+.custom-account-adjustment .adjustment-amount-brackets{display:flex;align-items:center;justify-content:flex-end;gap:2px;color:inherit;font-weight:700}
+.custom-account-adjustment .adjustment-amount-brackets::before{content:'(';}
+.custom-account-adjustment .adjustment-amount-brackets::after{content:')';}
+.custom-account-adjustment .adjustment-amount-brackets input{min-width:0;flex:1;text-align:right}
+.theme-dark .paper-line-row .amount-with-brackets{border-color:#304456}
+/* User-defined expense detail rows in Final Accounts */
+.paper-line-row.expense-entry-line>span:first-child input{border-left:0;text-align:left;padding-left:10px}
+.paper-line-row.expense-entry-line .amount-with-brackets{display:flex;align-items:center;justify-content:flex-end;min-width:0;border-left:1px solid #e6edf2;padding:0 8px}
+.paper-line-row.expense-entry-line .amount-with-brackets input{border:0;min-width:0;flex:1;padding:0 3px}
+.add-expense-line{margin:8px 0 10px 10px;padding:8px 11px;font-size:10px}
+.add-inline-adjustment{display:flex;margin:0 auto 14px;width:max-content;max-width:calc(100% - 20px);font-weight:850}
+.theme-dark .paper-line-row.expense-entry-line .amount-with-brackets{border-color:#304456}
